@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Mark Lorence C. Camacho, 2nd-year BS Computer Science student at Catanduanes State University.">
+    <title>Mark Lorence C. Camacho | Student Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Skip Link for Accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation -->
+    <nav aria-label="Main Navigation">
+        <div class="nav-container">
+            <a href="#about" class="nav-logo">Mark<span> Camacho</span></a>
+            
+            <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul id="nav-links" class="nav-links">
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#hobbies">Hobbies</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+        <!-- Header / About Section -->
+        <header id="about">
+            <div class="section-container">
+                <img src="mark2.jpg" alt="Portrait photo of Mark Lorence C. Camacho" class="profile-img">
+                
+                <h1>Hello, I am Mark Lorence C. Camacho</h1>
+                <p class="subtitle">2nd-Year BS Computer Science Student • Catanduanes State University</p>
+            
+                <p class="bio-text">
+                    I am 19 years old from Bato, Catanduanes. I built this portfolio to showcase my progress in web development and computer science, connect with classmates and instructors, and document the projects I build throughout college.
+                </p>
+              
+                <div class="hero-actions">
+                    <a href="#projects" class="btn-primary">View My Projects</a>
+                    <button type="button" id="unlock-potential-btn" class="btn-secondary" aria-expanded="false" aria-controls="potential-showcase">
+                        Unlock My Full Potential
+                    </button>
+                </div>
+
+                <figure id="potential-showcase" class="potential-showcase hidden">
+                    <img src="hireme.webp" alt="Mark Lorence C. Camacho full potential showcase" class="potential-img">
+                    <figcaption>Unlocking My Full Potential</figcaption>
+                </figure>
+            </div>
+        </header>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <div class="section-container">
+                <h2>My Skills</h2>
+                <p class="section-intro">Core programming languages and web technologies I am currently developing.</p>
+
+                <div class="skills-grid">
+                    <div class="skills-box">
+                        <div class="skill-header">
+                            <h3>C++</h3>
+                            <span>Foundational</span>
+                        </div>
+                        <p>Implementing data structures from scratch (arrays, linked lists, stacks, queues, trees, and hash tables) without relying on the STL.</p>
+                    </div>      
+                    
+                    <div class="skills-box">
+                        <div class="skill-header">
+                            <h3>HTML5</h3>
+                            <span>Foundational</span>
+                        </div>
+                        <p>Structuring clean, semantic, and accessible web pages with proper landmarks and form elements.</p>
+                    </div>  
+                    
+                    <div class="skills-box">
+                        <div class="skill-header">
+                            <h3>CSS3</h3>
+                            <span>Foundational</span>
+                        </div>
+                        <p>Building responsive layouts using Flexbox, CSS Grid, custom variables, and mobile-first media queries.</p>
+                    </div>          
+                    
+                    <div class="skills-box">
+                        <div class="skill-header">
+                            <h3>Java &amp; JavaScript</h3>
+                            <span>Beginner</span>
+                        </div>
+                        <p>Object-oriented programming fundamentals in Java and interactive DOM manipulation in JavaScript.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hobbies Section -->
+        <section id="hobbies">
+            <div class="section-container">
+                <h2>My Hobbies</h2>
+                <p class="section-intro">What I enjoy doing when I take a break from coding and coursework.</p>
+
+                <div class="hobbies-box">
+                    <ul>
+                        <li>Basketball</li>
+                        <li>Video Games</li>
+                        <li>Sleeping</li>
+                        <li>Eating</li>
+                    </ul>        
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <div class="section-container">
+                <h2>Projects</h2>
+                <p class="section-intro">Academic and personal works built during my Computer Science studies.</p>
+
+                <!-- Filter Controls -->
+                <div class="filter-buttons" role="group" aria-label="Filter projects by category">
+                    <button type="button" class="filter-btn active" data-filter="all">All</button>
+                    <button type="button" class="filter-btn" data-filter="web">Web Development</button>
+                    <button type="button" class="filter-btn" data-filter="cpp">C++ &amp; Algorithms</button>
+                    <button type="button" class="filter-btn" data-filter="others">Others</button>            
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-box" data-category="web">
+                        <span class="project-tag">HTML • CSS • JS</span>
+                        <h3>Personal Portfolio Website</h3>
+                        <p>
+                            A responsive personal website developed for CC104. Expanded from my midterm draft to include a mobile navigation menu, project filtering, and a live theme customizer.
+                        </p>
+                    </article>
+                    
+                    <article class="project-box" data-category="cpp">
+                        <span class="project-tag">C++ • Data Structures</span>
+                        <h3>Data Structures Library</h3>
+                        <p>
+                            Implementations of stacks, queues, singly and doubly linked lists, and binary trees built from scratch in C++.
+                        </p>
+                    </article>
+
+                    <article class="project-box" data-category="cpp">
+                        <span class="project-tag">Discrete Math • Logic</span>
+                        <h3>Recurrence</h3>
+                        <p>
+                            A presentation focused on recurrence relations and recursive definitions.
+                        </p>
+                    </article>
+                    
+                    <article class="project-box" data-category="others">
+                        <span class="project-tag">Basketball • DIY</span>
+                        <h3>DIY Basketball Hoop</h3>
+                        <p>
+                            A DIY basketball hoop built from scratch as a personal hobby project.
+                        </p>
+                    </article>
+
+                    <article class="project-box" data-category="others">
+                        <span class="project-tag">Electronics • Game</span>
+                        <h3>Electric Maze Game</h3>
+                        <p>
+                            An electronics game where touching the wire maze with the ring loop triggers a buzzer.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="section-container">
+                <h2>My Contacts</h2>
+                <p class="section-intro">Feel free to reach out for collaborations, coursework discussions, or feedback.</p>
+
+                <div class="contact-actions">
+                    <div class="button">
+                        <a href="mailto:marklorencecamacho@gmail.com">Send Email</a> 
+                    </div>
+
+                    <div class="button">
+                        <button type="button" id="copy-email-btn" class="copy-btn">Copy Email Address</button>
+                    </div>
+                  
+                    <div class="button">
+                        <a href="https://www.facebook.com/mark.camacho.5895" target="_blank" rel="noopener noreferrer">Facebook</a>
+                    </div>
+                </div>
+                <p id="copy-feedback" class="copy-feedback" aria-live="polite"></p>
+            </div>
+        </section>
+
+        <!-- How to Help Me Section -->
+        <section id="help">
+            <div class="section-container">
+                <h2>How to Help Me</h2>
+                <p class="section-intro">Want to support a hardworking Computer Science student's coffee and coding fund?</p>
+                
+                <div class="button help-action">
+                    <button type="button" id="open-waiver-btn" class="copy-btn">Support My Developer Journey</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Voluntary Support Waiver Modal -->
+    <div id="waiver-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="waiver-title">
+        <div class="modal-box">
+            <button type="button" id="close-waiver-btn" class="modal-close" aria-label="Close waiver">&times;</button>
+
+            <!-- Step 1: The "Contract" -->
+            <div id="waiver-form-view">
+                <h3 id="waiver-title">Voluntary Developer Support Waiver</h3>
+                <p class="waiver-subtitle">Official-Looking Contribution Agreement (100% Voluntary)</p>
+
+                <div class="waiver-terms">
+                    <p>
+                        By signing below, I, the undersigned supporter, voluntarily and enthusiastically pledge a non-refundable, goodwill financial contribution toward the academic survival, caffeine supply, and future software projects of <strong>Mark Lorence C. Camacho</strong>.
+                    </p>
+                    <p>
+                        I acknowledge that this contribution is made entirely of my own free will, with zero coercion, and purely out of appreciation for clean HTML, CSS, and JavaScript.
+                    </p>
+                </div>
+
+                <form id="waiver-form">
+                    <label for="pledge-amount">Enter Voluntary Pledge Amount (₱):</label>
+                    <input type="number" id="pledge-amount" placeholder="e.g., 100" min="1" max="1000000000" step="any" required>
+
+                    <label for="signer-name">Type Your Full Name as Digital Signature:</label>
+                    <input type="text" id="signer-name" placeholder="e.g., Juan Dela Cruz" required>
+
+                    <label class="checkbox-row">
+                        <input type="checkbox" id="agree-check" required>
+                        <span>I voluntarily agree to fund Mark's CS degree.</span>
+                    </label>
+
+                    <button type="submit" class="btn-primary submit-waiver-btn">Sign &amp; Transfer Funds</button>
+                </form>
+            </div>
+
+            <!-- Step 2: The "Receipt" & Joke Reveal -->
+            <div id="waiver-receipt-view" class="hidden">
+                <div class="receipt-badge">✓ TRANSACTION SIMULATED</div>
+                <h3>Thank You, <span id="receipt-name">Supporter</span>!</h3>
+                <p class="receipt-amount">Pledged: <strong id="receipt-amount"></strong></p>
+                
+                <div class="waiver-terms">
+                    <p><strong>Receipt Status:</strong> Officially Recorded in Mark's Heart</p>
+                    <p><strong>Actual Amount Charged:</strong> ₱0.00</p>
+                    <p>
+                        <em>Disclaimer: Relax! This is just a JavaScript DOM manipulation demo for my CC104 portfolio. No real payment gateway is connected and ₱0.00 was taken from you—though your moral support is greatly appreciated!</em>
+                    </p>
+                </div>
+
+                <button type="button" id="done-waiver-btn" class="btn-primary submit-waiver-btn">Awesome, Close Receipt</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Theme Customization Widget -->
+    <aside class="theme-widget" aria-label="Theme Customizer">
+        <button type="button" id="theme-toggle-btn" title="Customize Website Colors" aria-expanded="false">🎨 Theme</button>
+        
+        <div id="theme-panel" class="theme-panel hidden">
+            <h4>Theme Options</h4>
+            
+            <label for="preset-select">Built-in Themes:</label>
+            <select id="preset-select">
+                <option value="dark">Default Dark</option>
+                <option value="light">Clean Light</option>
+                <option value="forest">Midnight Forest</option>
+                <option value="sunset">Warm Sunset</option>
+                <option value="custom">Custom Colors</option>
+            </select>
+
+            <div class="custom-colors">
+                <p>Or create your own:</p>
+                <div class="color-row">
+                    <label for="bg-picker">Background:</label>
+                    <input type="color" id="bg-picker" value="#0f172a">
+                </div>
+                <div class="color-row">
+                    <label for="card-picker">Cards:</label>
+                    <input type="color" id="card-picker" value="#1e293b">
+                </div>
+                <div class="color-row">
+                    <label for="accent-picker">Accent:</label>
+                    <input type="color" id="accent-picker" value="#38bdf8">
+                </div>
+                <div class="color-row">
+                    <label for="text-picker">Text:</label>
+                    <input type="color" id="text-picker" value="#f8fafc">
+                </div>
+            </div>
+
+            <button id="reset-theme-btn" type="button">Reset to Default</button>
+        </div>
+    </aside>
+
+    <footer>
+        <p>&copy; 2026 Mark Lorence C. Camacho. Built for CC104 Final Project.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
